@@ -4,9 +4,9 @@ public class Exercise {
     // --- Smart Console Calculator ----
 
     //Step 1: Initialize the variable
-    double num1 = 10;
-    double num2 = 5;
-    char operator = '*';
+    double num1 = 100;
+    double num2 = 20;
+    char operator = '/';
     String again = "y";
 
     //Step 2: Use while loop to control execution
